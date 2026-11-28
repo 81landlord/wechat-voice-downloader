@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+bin/
+下载的语音/
+.DS_Store
